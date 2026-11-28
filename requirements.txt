@@ -1,0 +1,8 @@
+streamlit
+groq
+pypdf
+pandas
+pydantic
+python-dotenv
+fpdf2
+openpyxl
