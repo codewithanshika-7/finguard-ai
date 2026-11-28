@@ -4,7 +4,7 @@ An AI-assisted Accounts Payable (AP) workflow that extracts structured invoice d
 
 ## Key Features
 ## Dashboard Preview
-![FinGuard AI Dashboard](Screenshot 2026-11-28 220258.png)
+![FinGuard AI Dashboard](dashboard.png)
 - **Structured LLM Extraction:** Uses Pydantic schemas and Groq LLM JSON mode to extract invoice fields (`invoice_number`, `po_number`, `vendor_name`, `quantity`, `unit_price`, `gst_amount`, `grand_total`) from PDF text.
 - **Deterministic PO Reconciliation & Duplicate Check:** Matches extracted invoice data against SQLite `purchase_orders` records, flags unit price/quantity/total variances, and detects duplicate invoice submissions.
 - **Policy RAG Grounding:** Retrieves relevant rules from `data/procurement_policy.txt` using cosine similarity over token vectors to cite applicable procurement policies.
