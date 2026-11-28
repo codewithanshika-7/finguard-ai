@@ -3,6 +3,8 @@
 An AI-assisted Accounts Payable (AP) workflow that extracts structured invoice data from PDFs, reconciles invoices against Purchase Orders (POs) in SQLite, checks for duplicates and policy rules via retrieval, and generates executive audit summaries with persistent audit logging and Excel export.
 
 ## Key Features
+## Dashboard Preview
+![FinGuard AI Dashboard](Screenshot2026-11-28220256.png)
 - **Structured LLM Extraction:** Uses Pydantic schemas and Groq LLM JSON mode to extract invoice fields (`invoice_number`, `po_number`, `vendor_name`, `quantity`, `unit_price`, `gst_amount`, `grand_total`) from PDF text.
 - **Deterministic PO Reconciliation & Duplicate Check:** Matches extracted invoice data against SQLite `purchase_orders` records, flags unit price/quantity/total variances, and detects duplicate invoice submissions.
 - **Policy RAG Grounding:** Retrieves relevant rules from `data/procurement_policy.txt` using cosine similarity over token vectors to cite applicable procurement policies.
