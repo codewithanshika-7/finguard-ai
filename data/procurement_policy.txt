@@ -1,0 +1,4 @@
+POLICY-01 (Price Variance Threshold): Any invoice where the billed unit price exceeds the approved Purchase Order unit price must be flagged for audit. Variances above 5% require mandatory procurement head sign-off before payment release.
+POLICY-02 (Quantity & Three-Way Match): Billed item quantity must strictly match the approved PO quantity and vendor name. Partial or excess quantities require goods receipt verification.
+POLICY-03 (Duplicate Invoice Prevention): Identical invoice numbers from the same vendor or PO must be blocked/flagged immediately to prevent duplicate disbursement.
+POLICY-04 (Tax & Grand Total Integrity): GST and grand total figures must align with the approved PO commercial terms within a ₹1.00 rounding tolerance; unexplained total jumps require vendor credit/debit clarification.
