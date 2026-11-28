@@ -1,1 +1,31 @@
-*
+# Secrets & Environment
+.env
+.env.*
+*.pem
+*.key
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python Cache & Build Artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Local Database & Generated Sample PDFs
+*.db
+*.sqlite
+*.sqlite3
+test_invoice_*.pdf
+
+# IDE & OS Files
+.vscode/*
+!.vscode/settings.json
+.DS_Store
+Thumbs.db
